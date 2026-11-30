@@ -208,6 +208,7 @@ LetsDefend|[Phishing Email Analysis Resources](https://github.com/LetsDefend/Phi
 |Description|Author|Link|
 |-|-|-|
 |URL scanner and threat intelligence for malicious URLs|URLScan|[urlscan.io](https://urlscan.io/)|
+|Zero-dependency MIT Node.js CLI for parsing DMARC RUA XML/GZ aggregate reports, auditing RFC 7208 SPF 10-lookup budgets, and generating DMARC, MTA-STS, TLS-RPT, and BIMI DNS records|hanzili|[dmarc-rua-spf-cli](https://github.com/hanzili/dmarc-rua-spf-cli)|
 
 ## Training
 
