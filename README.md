@@ -209,6 +209,7 @@ LetsDefend|[Phishing Email Analysis Resources](https://github.com/LetsDefend/Phi
 |Description|Author|Link|
 |-|-|-|
 |URL scanner and threat intelligence for malicious URLs|URLScan|[urlscan.io](https://urlscan.io/)|
+|Free live DNS DMARC policy lookup, SPF alignment check, and draft TXT validator|QuorumProof|[QuorumProof DMARC Record Checker](https://quorumproof.com/tools/dmarc-checker/)|
 
 ## Training
 
