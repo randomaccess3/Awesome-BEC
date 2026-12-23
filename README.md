@@ -209,6 +209,7 @@ LetsDefend|[Phishing Email Analysis Resources](https://github.com/LetsDefend/Phi
 |Description|Author|Link|
 |-|-|-|
 |URL scanner and threat intelligence for malicious URLs|URLScan|[urlscan.io](https://urlscan.io/)|
+|Finds every link in a pasted email and checks each one for phishing and fake login pages|Scanify|[Phishing Email Checker](https://scanify.to/scam-email-checker)|
 
 ## Training
 
