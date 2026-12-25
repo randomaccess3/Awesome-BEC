@@ -1,5 +1,8 @@
 # Awesome-BEC
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/phillmoore)
+[![Sponsor on GitHub](https://img.shields.io/github/sponsors/randomaccess3?label=Sponsor&logo=githubsponsors)](https://github.com/sponsors/randomaccess3)
+
 Repository of attack and defensive information for Business Email Compromise investigations
 
 ## **Office365/AzureAD**
