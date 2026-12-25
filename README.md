@@ -1,10 +1,13 @@
 # Awesome-BEC
 
+[![Buy Me a Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=phillmoore&button_colour=FFDD00&font_colour=000000&font_family=Poppins&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/phillmoore)
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/randomaccess3)
+
 Repository of attack and defensive information for Business Email Compromise investigations
 
 ## Support
 
-* [Buy me a coffee via This Week In 4n6](https://thisweekin4n6.com/support/)
+* [Buy me a coffee](https://buymeacoffee.com/phillmoore)
 * [Sponsor me on GitHub](https://github.com/sponsors/randomaccess3)
 
 ## **Office365/AzureAD**
