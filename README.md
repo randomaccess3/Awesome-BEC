@@ -5,11 +5,6 @@
 
 Repository of attack and defensive information for Business Email Compromise investigations
 
-## Support
-
-* [Buy me a coffee](https://buymeacoffee.com/phillmoore)
-* [Sponsor me on GitHub](https://github.com/sponsors/randomaccess3)
-
 ## **Office365/AzureAD**
 
 * [ATT&CK O365](https://attack.mitre.org/matrices/enterprise/cloud/office365/)
