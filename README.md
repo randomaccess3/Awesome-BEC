@@ -212,6 +212,7 @@ LetsDefend|[Phishing Email Analysis Resources](https://github.com/LetsDefend/Phi
 |Description|Author|Link|
 |-|-|-|
 |URL scanner and threat intelligence for malicious URLs|URLScan|[urlscan.io](https://urlscan.io/)|
+|Free browser-side DNS-over-HTTPS (DoH) checker for MX, SPF (10-lookup audit), DMARC, 12-selector DKIM, and BIMI records against 2026 Google/Yahoo/Microsoft bulk-sender rules|Outbound Index|[Email Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker)|
 
 ## Training
 
