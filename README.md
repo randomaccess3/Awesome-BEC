@@ -189,6 +189,7 @@ Piotr Duszynski|[Modiishka](https://github.com/drk1wi/Modlishka)
 |A repository to help decipher the Microsoft 365 Unified Audit Log from a DFIR perspective|PuravsPoint|[DecipheringUAL](https://github.com/PuravsPoint/DecipheringUAL)
 |Analyze OAuth app posture, permissions, and behavior to detect potentially harmful apps|AppTotal|[AppTotal](https://apptotal.io/)|
 |Detection rules for identifying malicious OAuth applications in M365|randomaccess3|[Malicious OAuth App Detections](https://github.com/randomaccess3/detections/blob/main/M365_Oauth_Apps%2FMaliciousOauthAppDetections.json)|
+|Read-only PowerShell scripts for first-hour Microsoft 365 account compromise triage: inbox rule forwarding, external forwarding, recent OAuth consents, MFA methods, and disabled-user leftovers|Greg Mitchell|[m365-first-hour-toolkit](https://github.com/gregnmitchell/m365-first-hour-toolkit)|
 
 ### Assessment Tools
 
