@@ -90,6 +90,8 @@ Invictus IR|[Deep Dive: Forensic Analysis of eM Client](https://www.invictus-ir.
 cyberdom|[Microsoft 365 Cloud Investigation via Unified Audit Log: Insights and Tips](https://cyberdom.blog/2024/04/26/microsoft-365-cloud-investigation-via-unified-audit-log-insights-and-tips/)
 Kroll|[Enterprise Applications in M365 to Exfiltrate Data](https://www.kroll.com/en/insights/publications/cyber/enterprise-applications-in-m365-to-exfiltrate-data)
 securityaura|[Microsoft Unified Audit Log (UAL) - What You Come to Learn the Hard Way](https://medium.com/@securityaura/microsoft-unified-audit-log-ual-what-you-come-to-learn-the-hard-way-905a087a1558)
+AboutDFIR|[Which Emails Did the Threat Actor Access? Investigating a Microsoft 365 Mailbox Compromise](https://aboutdfir.com/search-and-lookup-wave-7-microsoft-365-audit-events/)
+Triskele Labs|[Revoke Sessions Won’t Stop a Stolen M365 Access Token](https://www.triskelelabs.com/resources/revoke-sessions-wont-stop-a-stolen-m365-access-token)
 
 ### Secure configuration guidance
 
