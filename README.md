@@ -212,6 +212,7 @@ LetsDefend|[Phishing Email Analysis Resources](https://github.com/LetsDefend/Phi
 
 |Description|Author|Link|
 |-|-|-|
+|Offline EML triage for sender mismatches and suspicious links, with a sample CEO fraud email|MrNoisyBoy|[Phish Analyzer](https://github.com/MrNoisyBoy/phish-analyzer)|
 |URL scanner and threat intelligence for malicious URLs|URLScan|[urlscan.io](https://urlscan.io/)|
 
 ## Training
